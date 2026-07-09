@@ -1,0 +1,14 @@
+[
+  {
+    "user_id": 4,
+    "message": "Your appointment on 2026-07-10 is confirmed.",
+    "read": true,
+    "id": 1
+  },
+  {
+    "user_id": 4,
+    "message": "Your appointment on 2026-07-10 is now 'confirmed'.",
+    "read": false,
+    "id": 2
+  }
+]

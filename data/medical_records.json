@@ -1,0 +1,10 @@
+[
+  {
+    "patient_id": 4,
+    "doctor_id": 2,
+    "diagnosis": "Mild hypertension",
+    "notes": "Advised low-sodium diet.",
+    "date": "2026-06-01",
+    "id": 1
+  }
+]

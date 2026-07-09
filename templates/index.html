@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Welcome{% endblock %}
+{% block content %}
+<div class="p-5 mb-4 bg-white rounded-3 shadow-sm">
+    <h1 class="display-6">Hospital Management System (MVP)</h1>
+    <p class="lead">A minimal skeleton with working authentication, appointments, medical records, prescriptions, payments and notifications — backed by simple JSON file storage.</p>
+    <a href="{{ url_for('auth.login') }}" class="btn btn-primary">Login</a>
+    <a href="{{ url_for('auth.register') }}" class="btn btn-outline-primary">Register</a>
+</div>
+{% endblock %}

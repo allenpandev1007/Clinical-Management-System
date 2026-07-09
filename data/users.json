@@ -1,0 +1,65 @@
+[
+  {
+    "name": "System Admin",
+    "email": "admin@hospital.com",
+    "password_hash": "scrypt:32768:8:1$C18RoUo4zD1Y948M$27c711e7a42574ace8b2abb88c6c6649d7e46fc84a72216e9f1986dc21a0f37ce00d4a4702af1cf02af08a892da12b0ae3af9d4ffa0b573fe15fb35b3826cb7b",
+    "role": "admin",
+    "department": null,
+    "phone": null,
+    "id": 1
+  },
+  {
+    "name": "Dr. Sarah Lee",
+    "email": "doctor1@hospital.com",
+    "password_hash": "scrypt:32768:8:1$j5TLC6mPULsaRLSY$15b555ebdbb7eee7a99950cf72319bc83ae5fd7c3dc8ecff5279e119149f09ff12daae8db1a42128d74a75ab03107d1b9384424e2888b6baaea106c3c4531036",
+    "role": "doctor",
+    "department": "Cardiology",
+    "phone": null,
+    "id": 2
+  },
+  {
+    "name": "Dr. James Okoro",
+    "email": "doctor2@hospital.com",
+    "password_hash": "scrypt:32768:8:1$Lh2ZwNp66YLcDcKp$359355fab328e6a829740db287fed32daa51e3f68fb8e34f36eb6266fb45c346dfaa6472eb934a1d9e9f0a1a5d818f6779eea05e2297a9f4a03e7789135185ce",
+    "role": "doctor",
+    "department": "General Medicine",
+    "phone": null,
+    "id": 3
+  },
+  {
+    "name": "John Smith",
+    "email": "patient1@hospital.com",
+    "password_hash": "scrypt:32768:8:1$ZnDzC0RFKMcIdcVo$776c57bc02e1d3cd36766091d80ae887bef754449795d4d69f705a1df2febe207d6b36801d6092d8b633089900fea665416a6d661b23244ada057c8805343a45",
+    "role": "patient",
+    "department": null,
+    "phone": "555-1000",
+    "id": 4
+  },
+  {
+    "name": "Emily Davis",
+    "email": "patient2@hospital.com",
+    "password_hash": "scrypt:32768:8:1$1PEalEpK4fmhRKWP$c34b2d970b0368c084d7e93b182f7628d31a7dfcc11d87bc80b9dd8f28338e972d78d38c2aea16935c53ee0b773220a0ed4c88f79aeee059596b13f6eea2fbb0",
+    "role": "patient",
+    "department": null,
+    "phone": "555-2000",
+    "id": 5
+  },
+  {
+    "name": "Chaplin Kosta",
+    "email": "kostac234@gmail.com",
+    "password_hash": "scrypt:32768:8:1$HkG4Hz0GtPQiK1hk$ba3c895afb9d1553431ad661f3eef9d0360154cc727784d3bde6fbc9f0bd574912996cfb3d30cdf2ba6cc2e2988738425e10cb5404571ae9b2be05637d7f886a",
+    "role": "patient",
+    "department": "",
+    "phone": "9876543120",
+    "id": 6
+  },
+  {
+    "name": "Gireesh",
+    "email": "gireesh123@gmail.com",
+    "password_hash": "scrypt:32768:8:1$qAs2DnHrRpcrVQuX$b82a2d9c2a4a0bf0422611050a4fef1f1fdee117e8f5db8bcc05677fa2c83a2385bf839c0785a26b7d360b07039c60f3d5be912d66f4bfabcd3868fae9f56891",
+    "role": "doctor",
+    "department": "Gynenacolgy",
+    "phone": "9513578462",
+    "id": 7
+  }
+]

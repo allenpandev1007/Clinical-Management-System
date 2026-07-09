@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Book Appointment{% endblock %}
+{% block content %}
+<h2>Book an Appointment</h2>
+<form method="POST" class="mt-3" style="max-width:500px;">
+    {% if current_user.role == 'admin' %}
+    <div class="mb-3">
+        <label class="form-label">Patient</label>
+        <select name="patient_id" class="form-select" required>
+            {% for p in patients %}<option value="{{ p.id }}">{{ p.name }}</option>{% endfor %}
+        </select>
+    </div>
+    {% endif %}
+    <div class="mb-3">
+        <label class="form-label">Doctor</label>
+        <select name="doctor_id" class="form-select" required>
+            {% for d in doctors %}<option value="{{ d.id }}">{{ d.name }} ({{ d.department or 'General' }})</option>{% endfor %}
+        </select>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Date</label>
+        <input type="date" name="date" class="form-control" required>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Time</label>
+        <input type="time" name="time" class="form-control" required>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Reason</label>
+        <textarea name="reason" class="form-control"></textarea>
+    </div>
+    <button class="btn btn-primary">Book Appointment</button>
+</form>
+{% endblock %}

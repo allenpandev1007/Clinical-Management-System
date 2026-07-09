@@ -1,0 +1,11 @@
+[
+  {
+    "patient_id": 4,
+    "doctor_id": 2,
+    "date": "2026-07-10",
+    "time": "10:00",
+    "reason": "Routine checkup",
+    "status": "confirmed",
+    "id": 1
+  }
+]

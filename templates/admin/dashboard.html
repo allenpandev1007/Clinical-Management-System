@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Admin Dashboard{% endblock %}
+{% block content %}
+<h2>Admin Dashboard</h2>
+<div class="row mt-4">
+    <div class="col-md-2">
+        <div class="card text-center shadow-sm"><div class="card-body">
+            <h6>Patients</h6><p class="display-6">{{ stats.patients }}</p>
+        </div></div>
+    </div>
+    <div class="col-md-2">
+        <div class="card text-center shadow-sm"><div class="card-body">
+            <h6>Doctors</h6><p class="display-6">{{ stats.doctors }}</p>
+        </div></div>
+    </div>
+    <div class="col-md-2">
+        <div class="card text-center shadow-sm"><div class="card-body">
+            <h6>Appointments</h6><p class="display-6">{{ stats.appointments }}</p>
+        </div></div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center shadow-sm"><div class="card-body">
+            <h6>Payments</h6><p class="display-6">{{ stats.payments }}</p>
+        </div></div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center shadow-sm"><div class="card-body">
+            <h6>Departments</h6><p class="display-6">{{ stats.departments }}</p>
+        </div></div>
+    </div>
+</div>
+<div class="mt-4">
+    <a href="{{ url_for('admin.users') }}" class="btn btn-primary">Manage Users</a>
+    <a href="{{ url_for('admin.departments') }}" class="btn btn-secondary">Manage Departments</a>
+</div>
+{% endblock %}

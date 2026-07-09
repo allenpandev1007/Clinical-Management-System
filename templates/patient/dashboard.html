@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Patient Dashboard{% endblock %}
+{% block content %}
+<h2>Welcome, {{ current_user.name }}</h2>
+<div class="row mt-4">
+    <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+            <div class="card-body">
+                <h5>Appointments</h5>
+                <p class="display-6">{{ appointments|length }}</p>
+                <a href="{{ url_for('appointments.list_appointments') }}" class="btn btn-sm btn-outline-primary">View</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+            <div class="card-body">
+                <h5>Medical Records</h5>
+                <p class="display-6">{{ records|length }}</p>
+                <a href="{{ url_for('medical_records.list_records') }}" class="btn btn-sm btn-outline-primary">View</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+            <div class="card-body">
+                <h5>Prescriptions</h5>
+                <p class="display-6">{{ prescriptions|length }}</p>
+                <a href="{{ url_for('prescriptions.list_prescriptions') }}" class="btn btn-sm btn-outline-primary">View</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+            <div class="card-body">
+                <h5>Unread Notifications</h5>
+                <p class="display-6">{{ unread_notifications }}</p>
+                <a href="{{ url_for('notifications.list_notifications') }}" class="btn btn-sm btn-outline-primary">View</a>
+            </div>
+        </div>
+    </div>
+</div>
+<a href="{{ url_for('appointments.book') }}" class="btn btn-primary mt-3">Book New Appointment</a>
+<a href="{{ url_for('payments.pay') }}" class="btn btn-success mt-3">Make Payment</a>
+{% endblock %}

@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Cardiology",
+    "description": "Heart & vascular care",
+    "id": 1
+  },
+  {
+    "name": "General Medicine",
+    "description": "General checkups & treatment",
+    "id": 2
+  },
+  {
+    "name": "Pediatrics",
+    "description": "Child healthcare",
+    "id": 3
+  }
+]

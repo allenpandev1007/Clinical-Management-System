@@ -1,0 +1,9 @@
+[
+  {
+    "patient_id": 4,
+    "amount": "150.00",
+    "purpose": "Consultation fee",
+    "status": "paid",
+    "id": 1
+  }
+]

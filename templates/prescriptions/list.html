@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Prescriptions{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center">
+    <h2>Prescriptions</h2>
+    {% if current_user.role in ['doctor', 'admin'] %}
+    <a href="{{ url_for('prescriptions.add') }}" class="btn btn-primary">Add Prescription</a>
+    {% endif %}
+</div>
+<table class="table table-bordered bg-white mt-3">
+    <thead><tr><th>Patient</th><th>Medicine</th><th>Dosage</th><th>Instructions</th><th>Date</th></tr></thead>
+    <tbody>
+    {% for p in prescriptions %}
+        <tr>
+            <td>{{ p.patient_name }}</td>
+            <td>{{ p.medicine }}</td>
+            <td>{{ p.dosage }}</td>
+            <td>{{ p.instructions }}</td>
+            <td>{{ p.date }}</td>
+        </tr>
+    {% else %}
+        <tr><td colspan="5" class="text-center text-muted">No prescriptions found.</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

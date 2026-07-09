@@ -1,0 +1,20 @@
+[
+  {
+    "patient_id": 4,
+    "doctor_id": 2,
+    "medicine": "Amlodipine 5mg",
+    "dosage": "Once daily",
+    "instructions": "Take in the morning with food.",
+    "date": "2026-06-01",
+    "id": 1
+  },
+  {
+    "patient_id": 4,
+    "doctor_id": 2,
+    "medicine": "Dolo 650",
+    "dosage": "1-0-1",
+    "instructions": "After food",
+    "date": "2026-07-26",
+    "id": 2
+  }
+]

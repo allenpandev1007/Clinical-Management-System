@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Departments{% endblock %}
+{% block content %}
+<h2>Departments</h2>
+<form method="POST" class="row g-2 mt-3 mb-4">
+    <div class="col-md-4"><input type="text" name="name" class="form-control" placeholder="Department name" required></div>
+    <div class="col-md-5"><input type="text" name="description" class="form-control" placeholder="Description"></div>
+    <div class="col-md-3"><button class="btn btn-primary w-100">Add Department</button></div>
+</form>
+<table class="table table-bordered bg-white">
+    <thead><tr><th>Name</th><th>Description</th><th>Action</th></tr></thead>
+    <tbody>
+    {% for d in departments %}
+        <tr>
+            <td>{{ d.name }}</td><td>{{ d.description }}</td>
+            <td>
+                <form method="POST" action="{{ url_for('admin.delete_department', dept_id=d.id) }}">
+                    <button class="btn btn-sm btn-danger">Delete</button>
+                </form>
+            </td>
+        </tr>
+    {% else %}
+        <tr><td colspan="3" class="text-center text-muted">No departments yet.</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+{% endblock %}
