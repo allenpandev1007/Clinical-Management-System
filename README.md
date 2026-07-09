@@ -1,4 +1,4 @@
-# Hospital Management System — MVP Skeleton
+# Hospital Management System
 
 A complete, runnable Flask MVP using **JSON files instead of a database**
 for storage. Built with Flask Blueprints, Flask-Login for auth, and
